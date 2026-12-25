@@ -1,0 +1,2710 @@
+{
+  "id": "c975b3a7-7b3d-4894-b2b9-933fe7028777",
+  "revision": 0,
+  "last_node_id": 123,
+  "last_link_id": 177,
+  "nodes": [
+    {
+      "id": 70,
+      "type": "Reroute",
+      "pos": [
+        538.6400380847319,
+        467.381124783765
+      ],
+      "size": [
+        225,
+        26
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 83
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            84,
+            91,
+            129
+          ]
+        }
+      ],
+      "title": "IMAGE",
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      }
+    },
+    {
+      "id": 76,
+      "type": "Reroute",
+      "pos": [
+        2294.5464036474477,
+        637.3726024068831
+      ],
+      "size": [
+        225,
+        26
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 91
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            92,
+            97
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      }
+    },
+    {
+      "id": 38,
+      "type": "ShowText|pysssss",
+      "pos": [
+        374.955748813893,
+        206.84009494933207
+      ],
+      "size": [
+        260.4375,
+        140
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 44
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ShowText|pysssss",
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "aux_id": "pythongosssss/ComfyUI-Custom-Scripts",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ComfyUI_00013_"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "Reroute",
+      "pos": [
+        2169.997947246631,
+        519.9991890299734
+      ],
+      "size": [
+        225,
+        26
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "widget": {
+            "name": "value"
+          },
+          "link": 132
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Width",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            126
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 97,
+      "type": "Reroute",
+      "pos": [
+        2169.997947246631,
+        549.9991649721874
+      ],
+      "size": [
+        225,
+        26
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "widget": {
+            "name": "value"
+          },
+          "link": 135
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Height",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            127
+          ]
+        }
+      ],
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false
+      }
+    },
+    {
+      "id": 72,
+      "type": "ImageScale",
+      "pos": [
+        2986.0329200590336,
+        394.5385468655952
+      ],
+      "size": [
+        252.71875,
+        181.328125
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 86
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 126
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 127
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            87,
+            88
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageScale",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {
+            "width": true,
+            "height": true
+          },
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "nearest-exact",
+        512,
+        512,
+        "disabled"
+      ]
+    },
+    {
+      "id": 55,
+      "type": "MaskToImage",
+      "pos": [
+        1859.9976209935912,
+        1389.998897130764
+      ],
+      "size": [
+        225,
+        48
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 63
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            74,
+            98
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskToImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 45,
+      "type": "PreviewImage",
+      "pos": [
+        2109.9979953622033,
+        1159.9986419824895
+      ],
+      "size": [
+        392.21875,
+        387.1875
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 105
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 88,
+      "type": "Reroute",
+      "pos": [
+        2157.096889384619,
+        601.9617985891282
+      ],
+      "size": [
+        225,
+        26
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "widget": {
+            "name": "value"
+          },
+          "link": 118
+        }
+      ],
+      "outputs": [
+        {
+          "label": "FileName",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            117
+          ]
+        }
+      ],
+      "title": "File Name",
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      }
+    },
+    {
+      "id": 73,
+      "type": "PreviewImage",
+      "pos": [
+        2650.9470795314564,
+        629.7587120060673
+      ],
+      "size": [
+        360.6875,
+        365.859375
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 87
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 75,
+      "type": "PreviewImage",
+      "pos": [
+        2654.9277478324093,
+        1103.0316671842463
+      ],
+      "size": [
+        641.765625,
+        701.359375
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 40,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 89
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 79,
+      "type": "Image Save",
+      "pos": [
+        3357.1354902902367,
+        908.2242123833203
+      ],
+      "size": [
+        306,
+        626
+      ],
+      "flags": {},
+      "order": 41,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 106
+        },
+        {
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": 117
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "files",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Image Save",
+        "cnr_id": "was-ns",
+        "ver": "3.0.0",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "UP[time(%Y-%m-%d)]",
+        "UP",
+        "_",
+        4,
+        "false",
+        "png",
+        96,
+        100,
+        "false",
+        "true",
+        "prefix_as_filename",
+        "false",
+        "false",
+        "false",
+        "true"
+      ]
+    },
+    {
+      "id": 74,
+      "type": "Mix Images By Mask",
+      "pos": [
+        3063.1008495590404,
+        958.648039744982
+      ],
+      "size": [
+        225,
+        120
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 39,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image1",
+          "type": "IMAGE",
+          "link": 97
+        },
+        {
+          "name": "image2",
+          "type": "IMAGE",
+          "link": 88
+        },
+        {
+          "name": "mask",
+          "type": "IMAGE",
+          "link": 98
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            89,
+            106
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Mix Images By Mask",
+        "cnr_id": "masquerade-nodes-comfyui",
+        "ver": "432cb4d146a391b387a0cd25ace824328b5b61cf",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 40,
+      "type": "Reroute",
+      "pos": [
+        349.9993729376008,
+        779.9989128997304
+      ],
+      "size": [
+        225,
+        26
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "",
+          "type": "*",
+          "link": 84
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            53,
+            146,
+            154
+          ]
+        }
+      ],
+      "title": "IMAGE",
+      "properties": {
+        "showOutputText": true,
+        "horizontal": false,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.1",
+          "input_ue_unconnectable": {}
+        }
+      }
+    },
+    {
+      "id": 116,
+      "type": "MaskToImage",
+      "pos": [
+        1479.9983991315635,
+        879.9987988923949
+      ],
+      "size": [
+        225,
+        48
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 150
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            153
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskToImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 122,
+      "type": "MaskToImage",
+      "pos": [
+        1479.9983991315635,
+        1329.9987423580437
+      ],
+      "size": [
+        225,
+        48
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 156
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            157
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskToImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 123,
+      "type": "PreviewImage",
+      "pos": [
+        1479.9983991315635,
+        1399.9986524084939
+      ],
+      "size": [
+        225,
+        280
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 157
+        }
+      ],
+      "outputs": [],
+      "title": "Preview (Nipples)",
+      "properties": {
+        "Node name for S&R": "PreviewImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 63,
+      "type": "GrowMask",
+      "pos": [
+        1859.9976209935912,
+        899.9989181127326
+      ],
+      "size": [
+        225,
+        82
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 161
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            73
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GrowMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        10,
+        false
+      ]
+    },
+    {
+      "id": 121,
+      "type": "SegsToCombinedMask",
+      "pos": [
+        1479.9983991315635,
+        1259.9986294193004
+      ],
+      "size": [
+        225,
+        72
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "segs",
+          "type": "SEGS",
+          "link": 159
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            156,
+            161
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SegsToCombinedMask",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 56,
+      "type": "ImpactGaussianBlurMask",
+      "pos": [
+        1859.9976209935912,
+        1229.9987549212326
+      ],
+      "size": [
+        225,
+        136
+      ],
+      "flags": {},
+      "order": 33,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 128
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            63
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImpactGaussianBlurMask",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": 64,
+      "type": "PreviewImage",
+      "pos": [
+        2289.9980539037797,
+        1589.9984662278007
+      ],
+      "size": [
+        225,
+        280
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 74
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 42,
+      "type": "aichemyYOLOv8Segmentation",
+      "pos": [
+        709.9987799117298,
+        1539.998472509395
+      ],
+      "size": [
+        315,
+        226.65625
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 53
+        }
+      ],
+      "outputs": [
+        {
+          "name": "segmentation",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": []
+        },
+        {
+          "name": "annotation",
+          "type": "IMAGE",
+          "slot_index": 1,
+          "links": [
+            105
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "aichemyYOLOv8Segmentation",
+        "cnr_id": "ComfyUI-aichemy-nodes",
+        "ver": "a8ca129f3c9c8fbffd672bf88ad670b6bb3d288a",
+        "aux_id": "HAL41/ComfyUI-aichemy-nodes",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "ntd11_anime_nsfw_segm_v5.pt",
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": 101,
+      "type": "GetImageSize",
+      "pos": [
+        734.6531565644761,
+        556.4171303322303
+      ],
+      "size": [
+        225,
+        160
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 129
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            130,
+            132,
+            169
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            133,
+            135,
+            171
+          ]
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GetImageSize",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.58"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 117,
+      "type": "PreviewImage",
+      "pos": [
+        1479.9983991315635,
+        949.9991147194305
+      ],
+      "size": [
+        225,
+        280
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 153
+        }
+      ],
+      "outputs": [],
+      "title": "Preview",
+      "properties": {
+        "Node name for S&R": "PreviewImage",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 59,
+      "type": "AddMask",
+      "pos": [
+        1859.9976209935912,
+        809.9986859536518
+      ],
+      "size": [
+        237.078125,
+        96
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "mask1",
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "mask2",
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "AddMask",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 115,
+      "type": "SegsToCombinedMask",
+      "pos": [
+        1479.9983991315635,
+        809.9986859536518
+      ],
+      "size": [
+        225,
+        72
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "segs",
+          "type": "SEGS",
+          "link": 148
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            150,
+            163
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SegsToCombinedMask",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 58,
+      "type": "GrowMask",
+      "pos": [
+        2159.997989080609,
+        979.9989892174983
+      ],
+      "size": [
+        225,
+        82
+      ],
+      "flags": {},
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 66
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            128
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GrowMask",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        2,
+        false
+      ]
+    },
+    {
+      "id": 113,
+      "type": "SegmDetectorSEGS",
+      "pos": [
+        709.9987799117298,
+        809.9986859536518
+      ],
+      "size": [
+        400,
+        316
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "segm_detector",
+          "type": "SEGM_DETECTOR",
+          "link": 145
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 146
+        },
+        {
+          "name": "detailer_hook",
+          "shape": 7,
+          "type": "DETAILER_HOOK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SEGS",
+          "type": "SEGS",
+          "links": [
+            147,
+            148
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SegmDetectorSEGS",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": [
+        0.5,
+        2,
+        6,
+        10,
+        "pussy, anus, penis, testicles, x-ray, cross-section"
+      ]
+    },
+    {
+      "id": 114,
+      "type": "SEGSPreview",
+      "pos": [
+        1159.9987233773786,
+        809.9986859536518
+      ],
+      "size": [
+        280,
+        400
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "segs",
+          "type": "SEGS",
+          "link": 147
+        },
+        {
+          "name": "fallback_image_opt",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "shape": 6,
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SEGSPreview",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": [
+        true,
+        0.2
+      ]
+    },
+    {
+      "id": 118,
+      "type": "SegmDetectorSEGS",
+      "pos": [
+        709.9987799117298,
+        1269.9987904736156
+      ],
+      "size": [
+        400,
+        316
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "segm_detector",
+          "type": "SEGM_DETECTOR",
+          "link": 155
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 154
+        },
+        {
+          "name": "detailer_hook",
+          "shape": 7,
+          "type": "DETAILER_HOOK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SEGS",
+          "type": "SEGS",
+          "links": [
+            158,
+            159
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SegmDetectorSEGS",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": [
+        0.01,
+        50,
+        6,
+        10,
+        "nipples"
+      ]
+    },
+    {
+      "id": 120,
+      "type": "SEGSPreview",
+      "pos": [
+        1159.9987233773786,
+        1259.9986294193004
+      ],
+      "size": [
+        280,
+        400
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "segs",
+          "type": "SEGS",
+          "link": 158
+        },
+        {
+          "name": "fallback_image_opt",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "shape": 6,
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SEGSPreview",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": [
+        true,
+        0.2
+      ]
+    },
+    {
+      "id": 111,
+      "type": "UltralyticsDetectorProvider",
+      "pos": [
+        349.9993729376008,
+        849.9989243943271
+      ],
+      "size": [
+        270,
+        130.65625
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "BBOX_DETECTOR",
+          "type": "BBOX_DETECTOR",
+          "links": null
+        },
+        {
+          "name": "SEGM_DETECTOR",
+          "type": "SEGM_DETECTOR",
+          "links": [
+            145,
+            155
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UltralyticsDetectorProvider",
+        "cnr_id": "comfyui-impact-subpack",
+        "ver": "1.3.5"
+      },
+      "widgets_values": [
+        "segm/ntd11_anime_nsfw_segm_v5.pt"
+      ]
+    },
+    {
+      "id": 61,
+      "type": "MaskComposite",
+      "pos": [
+        2159.997989080609,
+        809.9986859536518
+      ],
+      "size": [
+        225,
+        170.65625
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "destination",
+          "type": "MASK",
+          "link": 163
+        },
+        {
+          "name": "source",
+          "type": "MASK",
+          "link": 73
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 0,
+          "links": [
+            66
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskComposite",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        0,
+        0,
+        "add"
+      ]
+    },
+    {
+      "id": 105,
+      "type": "ImpactInt",
+      "pos": [
+        1019.9984974998922,
+        109.99958544914648
+      ],
+      "size": [
+        225,
+        104
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": 142
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            166
+          ]
+        }
+      ],
+      "title": "Longside ÷ value",
+      "properties": {
+        "Node name for S&R": "ImpactInt",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": [
+        100
+      ]
+    },
+    {
+      "id": 37,
+      "type": "Load Image Batch",
+      "pos": [
+        -268.38410771018084,
+        203.1873955733787
+      ],
+      "size": [
+        498.453125,
+        371.984375
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            83
+          ]
+        },
+        {
+          "name": "filename_text",
+          "type": "STRING",
+          "links": [
+            44,
+            118
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Load Image Batch",
+        "cnr_id": "was-ns",
+        "ver": "3.0.0",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "incremental_image",
+        0,
+        "fixed",
+        0,
+        "Batch 001      ",
+        "/Users/<user>/ComfyUI/input/mosaic_in",
+        "*.png",
+        "false",
+        "false"
+      ]
+    },
+    {
+      "id": 69,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        1542.8761185583317,
+        359.7544649837041
+      ],
+      "size": [
+        225,
+        188
+      ],
+      "flags": {},
+      "order": 32,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 176
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 172
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 171
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "slot_index": 0,
+          "links": [
+            94
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss",
+        "aux_id": "pythongosssss/ComfyUI-Custom-Scripts",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "( c / b ) * a"
+      ]
+    },
+    {
+      "id": 71,
+      "type": "ImageScale",
+      "pos": [
+        2648.0331978730323,
+        390.53880706513746
+      ],
+      "size": [
+        252.71875,
+        181.328125
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 92
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 174
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 94
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            86
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageScale",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {
+            "width": true,
+            "height": true
+          },
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "lanczos",
+        512,
+        512,
+        "disabled"
+      ]
+    },
+    {
+      "id": 68,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        1543.761523067269,
+        148.13517903661568
+      ],
+      "size": [
+        225,
+        188
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 175
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 170
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 169
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "slot_index": 0,
+          "links": [
+            174
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss",
+        "aux_id": "pythongosssss/ComfyUI-Custom-Scripts",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "( c / b ) * a"
+      ]
+    },
+    {
+      "id": 78,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        1289.904445144487,
+        106.72689584524642
+      ],
+      "size": [
+        225,
+        188
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 29,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 166
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 167
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "slot_index": 0,
+          "links": []
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            175,
+            176
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss",
+        "aux_id": "pythongosssss/ComfyUI-Custom-Scripts",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "b / ( b / a )"
+      ]
+    },
+    {
+      "id": 109,
+      "type": "ImpactInt",
+      "pos": [
+        3355.3212631777433,
+        1606.0485532793691
+      ],
+      "size": [
+        270,
+        104
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            177
+          ]
+        }
+      ],
+      "title": "Mosaic Pixels (gather pixels)",
+      "properties": {
+        "Node name for S&R": "ImpactInt",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2"
+      },
+      "widgets_values": [
+        10
+      ]
+    },
+    {
+      "id": 110,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        1019.9984974998922,
+        209.999471441811
+      ],
+      "size": [
+        225,
+        188
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 177
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 165
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "slot_index": 0,
+          "links": [
+            142
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss",
+        "aux_id": "pythongosssss/ComfyUI-Custom-Scripts",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "b / a"
+      ]
+    },
+    {
+      "id": 66,
+      "type": "ImpactMinMax",
+      "pos": [
+        1271.4868546064854,
+        309.16264611576344
+      ],
+      "size": [
+        225,
+        132
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "type": "*",
+          "link": 130
+        },
+        {
+          "name": "b",
+          "type": "*",
+          "link": 133
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "slot_index": 0,
+          "links": [
+            165,
+            167,
+            170,
+            172
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImpactMinMax",
+        "cnr_id": "comfyui-impact-pack",
+        "ver": "8.22.2",
+        "ue_properties": {
+          "version": "7.1",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        true
+      ]
+    }
+  ],
+  "links": [
+    [
+      44,
+      37,
+      1,
+      38,
+      0,
+      "STRING"
+    ],
+    [
+      53,
+      40,
+      0,
+      42,
+      0,
+      "IMAGE"
+    ],
+    [
+      63,
+      56,
+      0,
+      55,
+      0,
+      "MASK"
+    ],
+    [
+      66,
+      61,
+      0,
+      58,
+      0,
+      "MASK"
+    ],
+    [
+      73,
+      63,
+      0,
+      61,
+      1,
+      "MASK"
+    ],
+    [
+      74,
+      55,
+      0,
+      64,
+      0,
+      "IMAGE"
+    ],
+    [
+      83,
+      37,
+      0,
+      70,
+      0,
+      "*"
+    ],
+    [
+      84,
+      70,
+      0,
+      40,
+      0,
+      "*"
+    ],
+    [
+      86,
+      71,
+      0,
+      72,
+      0,
+      "IMAGE"
+    ],
+    [
+      87,
+      72,
+      0,
+      73,
+      0,
+      "IMAGE"
+    ],
+    [
+      88,
+      72,
+      0,
+      74,
+      1,
+      "IMAGE"
+    ],
+    [
+      89,
+      74,
+      0,
+      75,
+      0,
+      "IMAGE"
+    ],
+    [
+      91,
+      70,
+      0,
+      76,
+      0,
+      "*"
+    ],
+    [
+      92,
+      76,
+      0,
+      71,
+      0,
+      "IMAGE"
+    ],
+    [
+      94,
+      69,
+      0,
+      71,
+      2,
+      "INT"
+    ],
+    [
+      97,
+      76,
+      0,
+      74,
+      0,
+      "IMAGE"
+    ],
+    [
+      98,
+      55,
+      0,
+      74,
+      2,
+      "IMAGE"
+    ],
+    [
+      105,
+      42,
+      1,
+      45,
+      0,
+      "IMAGE"
+    ],
+    [
+      106,
+      74,
+      0,
+      79,
+      0,
+      "IMAGE"
+    ],
+    [
+      117,
+      88,
+      0,
+      79,
+      1,
+      "STRING"
+    ],
+    [
+      118,
+      37,
+      1,
+      88,
+      0,
+      "*"
+    ],
+    [
+      126,
+      96,
+      0,
+      72,
+      1,
+      "INT"
+    ],
+    [
+      127,
+      97,
+      0,
+      72,
+      2,
+      "INT"
+    ],
+    [
+      128,
+      58,
+      0,
+      56,
+      0,
+      "MASK"
+    ],
+    [
+      129,
+      70,
+      0,
+      101,
+      0,
+      "IMAGE"
+    ],
+    [
+      130,
+      101,
+      0,
+      66,
+      0,
+      "*"
+    ],
+    [
+      132,
+      101,
+      0,
+      96,
+      0,
+      "*"
+    ],
+    [
+      133,
+      101,
+      1,
+      66,
+      1,
+      "*"
+    ],
+    [
+      135,
+      101,
+      1,
+      97,
+      0,
+      "*"
+    ],
+    [
+      142,
+      110,
+      0,
+      105,
+      0,
+      "INT"
+    ],
+    [
+      145,
+      111,
+      1,
+      113,
+      0,
+      "SEGM_DETECTOR"
+    ],
+    [
+      146,
+      40,
+      0,
+      113,
+      1,
+      "IMAGE"
+    ],
+    [
+      147,
+      113,
+      0,
+      114,
+      0,
+      "SEGS"
+    ],
+    [
+      148,
+      113,
+      0,
+      115,
+      0,
+      "SEGS"
+    ],
+    [
+      150,
+      115,
+      0,
+      116,
+      0,
+      "MASK"
+    ],
+    [
+      153,
+      116,
+      0,
+      117,
+      0,
+      "IMAGE"
+    ],
+    [
+      154,
+      40,
+      0,
+      118,
+      1,
+      "IMAGE"
+    ],
+    [
+      155,
+      111,
+      1,
+      118,
+      0,
+      "SEGM_DETECTOR"
+    ],
+    [
+      156,
+      121,
+      0,
+      122,
+      0,
+      "MASK"
+    ],
+    [
+      157,
+      122,
+      0,
+      123,
+      0,
+      "IMAGE"
+    ],
+    [
+      158,
+      118,
+      0,
+      120,
+      0,
+      "SEGS"
+    ],
+    [
+      159,
+      118,
+      0,
+      121,
+      0,
+      "SEGS"
+    ],
+    [
+      161,
+      121,
+      0,
+      63,
+      0,
+      "MASK"
+    ],
+    [
+      163,
+      115,
+      0,
+      61,
+      0,
+      "MASK"
+    ],
+    [
+      165,
+      66,
+      0,
+      110,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      166,
+      105,
+      0,
+      78,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      167,
+      66,
+      0,
+      78,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      169,
+      101,
+      0,
+      68,
+      2,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      170,
+      66,
+      0,
+      68,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      171,
+      101,
+      1,
+      69,
+      2,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      172,
+      66,
+      0,
+      69,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      174,
+      68,
+      0,
+      71,
+      1,
+      "INT"
+    ],
+    [
+      175,
+      78,
+      1,
+      68,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      176,
+      78,
+      1,
+      69,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      177,
+      109,
+      0,
+      110,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 3,
+      "title": "Group",
+      "bounding": [
+        340,
+        740,
+        1361.800048828125,
+        963.5999755859375
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "Group",
+      "bounding": [
+        1012.3117065429688,
+        33.127357482910156,
+        751.4513549804688,
+        464.6278076171875
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "Group",
+      "bounding": [
+        1850,
+        740,
+        666.7657470703125,
+        1109.5999755859375
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "Group",
+      "bounding": [
+        2638.035400390625,
+        316.939453125,
+        1035.10302734375,
+        1497.4681396484375
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.30083133662213496,
+      "offset": [
+        938.6374005810358,
+        783.6279086015843
+      ]
+    },
+    "reroutes": [
+      {
+        "id": 3,
+        "pos": [
+          729.3128051757812,
+          714.4844360351562
+        ],
+        "linkIds": [
+          91
+        ]
+      },
+      {
+        "id": 6,
+        "pos": [
+          2620.888427734375,
+          1019.1318359375
+        ],
+        "linkIds": [
+          98
+        ]
+      },
+      {
+        "id": 7,
+        "pos": [
+          1286.9061279296875,
+          256.7275390625
+        ],
+        "linkIds": [
+          165,
+          167,
+          170,
+          172
+        ]
+      },
+      {
+        "id": 8,
+        "pos": [
+          1211.133056640625,
+          629.9541625976562
+        ],
+        "linkIds": [
+          118
+        ]
+      },
+      {
+        "id": 10,
+        "pos": [
+          2580,
+          270
+        ],
+        "linkIds": [
+          117
+        ]
+      },
+      {
+        "id": 11,
+        "parentId": 10,
+        "pos": [
+          3402.086181640625,
+          273.6805725097656
+        ],
+        "linkIds": [
+          117
+        ]
+      },
+      {
+        "id": 12,
+        "pos": [
+          2599.144775390625,
+          560.6302490234375
+        ],
+        "linkIds": [
+          127
+        ]
+      },
+      {
+        "id": 13,
+        "pos": [
+          2599.145263671875,
+          530.5772094726562
+        ],
+        "linkIds": [
+          126
+        ]
+      },
+      {
+        "id": 16,
+        "pos": [
+          3649.273681640625,
+          1564.2081298828125
+        ],
+        "linkIds": [
+          177
+        ]
+      },
+      {
+        "id": 17,
+        "parentId": 18,
+        "pos": [
+          964.83984375,
+          367.3617248535156
+        ],
+        "linkIds": [
+          177
+        ]
+      },
+      {
+        "id": 18,
+        "parentId": 16,
+        "pos": [
+          2579.394287109375,
+          1231.7969970703125
+        ],
+        "linkIds": [
+          177
+        ]
+      },
+      {
+        "id": 19,
+        "pos": [
+          3042.730224609375,
+          1051.198486328125
+        ],
+        "linkIds": [
+          89
+        ]
+      },
+      {
+        "id": 20,
+        "pos": [
+          303.2846374511719,
+          723.3458862304688
+        ],
+        "linkIds": [
+          84
+        ]
+      }
+    ],
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "frontendVersion": "1.42.15",
+    "linkExtensions": [
+      {
+        "id": 84,
+        "parentId": 20
+      },
+      {
+        "id": 89,
+        "parentId": 19
+      },
+      {
+        "id": 91,
+        "parentId": 3
+      },
+      {
+        "id": 98,
+        "parentId": 6
+      },
+      {
+        "id": 117,
+        "parentId": 11
+      },
+      {
+        "id": 118,
+        "parentId": 8
+      },
+      {
+        "id": 126,
+        "parentId": 13
+      },
+      {
+        "id": 127,
+        "parentId": 12
+      },
+      {
+        "id": 165,
+        "parentId": 7
+      },
+      {
+        "id": 167,
+        "parentId": 7
+      },
+      {
+        "id": 170,
+        "parentId": 7
+      },
+      {
+        "id": 172,
+        "parentId": 7
+      },
+      {
+        "id": 177,
+        "parentId": 17
+      }
+    ]
+  },
+  "version": 0.4
+}
